@@ -10,17 +10,17 @@ plainly, like someone who has been there.
 import os
 
 LETTER = (
-    "Hey — I heard what happened, and I'm really sorry. That sick feeling "
-    "in your stomach, replaying it over and over? I've been there. It "
-    "doesn't mean you're stupid. It means you tried something new and it "
-    "went wrong, and that happens to everyone who ever touches this stuff.\n\n"
-    "Here's the one thing I learned the hard way: only put in money you "
-    "could watch disappear and still sleep at night. Not \"money you can "
-    "afford to lose\" in theory — money you'd honestly be okay never seeing "
-    "again. That one rule would have saved me more than once.\n\n"
+    "Hey — I heard what happened, and I'm really sorry. I still remember "
+    "my first one: I couldn't sleep, just kept refreshing the screen, "
+    "hoping the numbers would change. That sick feeling doesn't mean "
+    "you're stupid. It means you got burned — like I did.\n\n"
+    "Here's the one thing I learned the expensive way: only put in money "
+    "you could watch disappear and still sleep at night. Not \"money you "
+    "can afford to lose\" in theory — money you'd honestly be okay never "
+    "seeing again. I wish someone had told me that before my first one.\n\n"
     "You haven't ruined anything that matters. Give it a few days. When "
-    "you're ready, start smaller. I'm here — and next time, call me "
-    "before you click, not after."
+    "you're ready, start smaller — and next time, let's look at it "
+    "together first. I'm here."
 )
 
 
